@@ -1,4 +1,9 @@
 # IDA-LESSONS
+ЗАДАЧИ
+
+1) Мы поменяли переход jz на jnz в нужную ветвь и ломанули
+
+<img width="587" height="299" alt="image" src="https://github.com/user-attachments/assets/1822638b-eee9-436e-860f-0ed3f7bceffa" />
 
 1)калькулятор view-calculate
 
